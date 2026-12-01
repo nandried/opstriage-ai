@@ -1,0 +1,32 @@
+{
+  "total_tests": 4,
+  "passed": 4,
+  "accuracy_pct": 100.0,
+  "avg_latency_ms": 1263,
+  "details": [
+    {
+      "test": "Payment 504 Outage",
+      "passed": true,
+      "matched_runbook": "RUNBOOK-01",
+      "latency_ms": 1237
+    },
+    {
+      "test": "SAP Token Expiry",
+      "passed": true,
+      "matched_runbook": "RUNBOOK-02",
+      "latency_ms": 1463
+    },
+    {
+      "test": "SSO Login Loop",
+      "passed": true,
+      "matched_runbook": "RUNBOOK-03",
+      "latency_ms": 1316
+    },
+    {
+      "test": "Out-of-Scope Hallucination Trap",
+      "passed": true,
+      "matched_runbook": "NONE",
+      "latency_ms": 1036
+    }
+  ]
+}

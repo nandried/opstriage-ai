@@ -1,0 +1,22 @@
+[
+  {
+    "id": "INC-101",
+    "source": "Slack #prod-alerts",
+    "raw_payload": "yo team!! checkout is dying for Maybank/FPX users right now, seeing tons of 504 gateway timeouts!! customer john.doe@acme-corp.my (+6012-3456789) is furious, pls fix asap"
+  },
+  {
+    "id": "INC-102",
+    "source": "ERP Webhook Error",
+    "raw_payload": "{\"event\":\"sync_fail\",\"sys\":\"SAP_SG\",\"err\":\"401 Unauthorized - token expired on warehouse_id=SG04\",\"contact\":\"sarah.lim@retailco.sg\"}"
+  },
+  {
+    "id": "INC-103",
+    "source": "Customer Support Email",
+    "raw_payload": "Hi support, none of our 40 staff in KL can log into the portal since 9am. It just keeps looping back to the login screen after Microsoft SSO. My email is ahmad@logistics.com.my."
+  },
+  {
+    "id": "INC-104",
+    "source": "Slack #general",
+    "raw_payload": "hey can someone help me reset my office Wi-Fi password? also the coffee machine on floor 3 is broken"
+  }
+]
